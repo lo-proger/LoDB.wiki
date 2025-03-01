@@ -9,4 +9,9 @@
 
 ## Команды
 
-- Соз
+arg - Аргумент
+
+- Создание БД - CREATE DATABASE arg
+- Посмотреть все БД - SHOW DATABASE
+- Удалить БД - DROP DATABASE arg
+- Использовать БД - 
