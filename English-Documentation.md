@@ -15,6 +15,7 @@ arg - Argument(name of the database or Table)
 - Delete DB - DROP DATABASE arg
 - Use DB - USE arg
 - Create a table - CREATE TABLE arg (You need to use a database)
+- EXIT - exit
 
 A complete description of each command by link.
 
