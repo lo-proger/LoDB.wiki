@@ -9,9 +9,10 @@
 
 ## Команды
 
-arg - Аргумент
+arg - Аргумент(название БД или Таблицы)
 
 - Создание БД - CREATE DATABASE arg
 - Посмотреть все БД - SHOW DATABASE
 - Удалить БД - DROP DATABASE arg
-- Использовать БД - 
+- Использовать БД - USE arg
+- CREATE TABLE arg
